@@ -1,0 +1,16 @@
+{
+  "name": "terma-tibetan-atelier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TERMA གཏེར་མ། — Tibetan handcrafted atelier multi-page website concept",
+  "scripts": {
+    "build:viewer": "esbuild src/viewer/main.js --bundle --format=iife --global-name=TermaViewer --outfile=assets/js/viewer.bundle.js --target=es2020 --minify --legal-comments=none",
+    "preview": "npx serve ."
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

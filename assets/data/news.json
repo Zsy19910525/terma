@@ -1,0 +1,643 @@
+{
+ "updatedAt": "2026-12-25T17:00:00+08:00",
+ "sourceNote": "Demo news for the TERMA prototype. Headlines summarized from public reports; replace via assets/data/news.json.",
+ "items": [
+  {
+   "id": "museum-design-2026",
+   "date": "2026-12-25",
+   "category": "culture",
+   "image": "assets/images/craft/jewelry.webp",
+   "tib": "གསར་འགྱུར།",
+   "source": "中国西藏新闻网 · 西藏商报",
+   "url": "https://www.xzxw.com/xw/xzyw/2026-12/25/content_6986318.html",
+   "loc": {
+    "zh": {
+     "title": "西藏博物馆文创产品设计赛启动",
+     "summary": "以馆藏铁柄铜镜为原型，西藏博物馆启动文创产品设计赛，征集文创产品、虚拟 IP 与品牌策划作品，投稿时间为 2027 年 1 月 1 日至 3 月 31 日。"
+    },
+    "en": {
+     "title": "Tibet Museum launches cultural-creative design competition",
+     "summary": "Using the iron-handled bronze mirror in the collection as the prototype, the Tibet Museum launched a cultural and creative product design competition to collect cultural and creative products, virtual IP and brand planning works. The submission period is from January 1 to March 31, 2027."
+    },
+    "es": {
+     "title": "Lanzado concurso de diseño de productos culturales y creativos del Museo del Tíbet",
+     "summary": "Utilizando el espejo de bronce con mango de hierro de la colección como prototipo, el Museo del Tíbet lanzó un concurso de diseño de productos culturales y creativos para recopilar productos culturales y creativos, propiedad intelectual virtual y trabajos de planificación de marcas. El plazo de presentación es del 1 de enero al 31 de marzo de 2027."
+    },
+    "fr": {
+     "title": "Lancement du concours de conception de produits culturels et créatifs du Musée du Tibet",
+     "summary": "En utilisant le miroir en bronze à manche en fer de la collection comme prototype, le Musée du Tibet a lancé un concours de conception de produits culturels et créatifs pour collecter des produits culturels et créatifs, des œuvres de propriété intellectuelle virtuelle et de planification de marque. La période de soumission est du 1er janvier au 31 mars 2027."
+    },
+    "de": {
+     "title": "Wettbewerb für kulturelles und kreatives Produktdesign des Tibet-Museums gestartet",
+     "summary": "Unter Verwendung des Bronzespiegels mit Eisengriff in der Sammlung als Prototyp startete das Tibet-Museum einen Wettbewerb für kulturelles und kreatives Produktdesign, um kulturelle und kreative Produkte, virtuelles geistiges Eigentum und Markenplanungsarbeiten zu sammeln. Der Einreichungszeitraum ist vom 1. Januar bis 31. März 2027."
+    },
+    "it": {
+     "title": "Lancio del concorso di progettazione di prodotti culturali e creativi del Museo del Tibet",
+     "summary": "Utilizzando lo specchio in bronzo con manico in ferro della collezione come prototipo, il Museo del Tibet ha lanciato un concorso di design di prodotto culturale e creativo per raccogliere prodotti culturali e creativi, proprietà intellettuale virtuale e lavori di pianificazione del marchio. Il periodo di presentazione è dal 1 gennaio al 31 marzo 2027."
+    },
+    "pt": {
+     "title": "Lançado concurso de design de produtos culturais e criativos do Museu do Tibete",
+     "summary": "Usando o espelho de bronze com cabo de ferro da coleção como protótipo, o Museu do Tibete lançou um concurso de design de produtos culturais e criativos para coletar produtos culturais e criativos, IP virtual e trabalhos de planejamento de marca. O período de submissão é de 1º de janeiro a 31 de março de 2027."
+    },
+    "ru": {
+     "title": "Объявлен конкурс на дизайн культурной и творческой продукции Тибетского музея",
+     "summary": "Используя бронзовое зеркало с железной ручкой из коллекции в качестве прототипа, Тибетский музей объявил конкурс культурного и творческого дизайна продуктов, чтобы собрать культурные и творческие продукты, виртуальную интеллектуальную собственность и работы по планированию бренда. Срок подачи заявок – с 1 января по 31 марта 2027 года."
+    },
+    "ja": {
+     "title": "チベット博物館の文化的かつ創造的な製品デザインコンペティションが開始",
+     "summary": "チベット博物館は、コレクションにある鉄柄の青銅鏡をプロトタイプとして使用し、文化的および創造的な製品、仮想IP、およびブランド計画の作品を収集するための文化的および創造的な製品デザインコンペティションを開始しました。応募期間は2027年1月1日から3月31日まで。"
+    },
+    "ko": {
+     "title": "티베트 박물관 문화창의적 제품 디자인 공모전 개최",
+     "summary": "티베트 박물관은 컬렉션에 포함된 철제 청동거울을 프로토타입으로 활용하여 문화창의적 제품, 가상 IP 및 브랜드 기획 작품을 수집하기 위한 문화창의적 제품 디자인 공모전을 시작했습니다. 제출기간은 2027년 1월 1일부터 3월 31일까지이다."
+    },
+    "ar": {
+     "title": "إطلاق مسابقة تصميم المنتجات الثقافية والإبداعية لمتحف التبت",
+     "summary": "باستخدام المرآة البرونزية ذات المقبض الحديدي الموجودة في المجموعة كنموذج أولي، أطلق متحف التبت مسابقة لتصميم المنتجات الثقافية والإبداعية لجمع المنتجات الثقافية والإبداعية والملكية الفكرية الافتراضية وأعمال تخطيط العلامات التجارية. فترة التقديم من 1 يناير إلى 31 مارس 2027."
+    },
+    "hi": {
+     "title": "तिब्बत संग्रहालय सांस्कृतिक और रचनात्मक उत्पाद डिजाइन प्रतियोगिता शुरू की गई",
+     "summary": "प्रोटोटाइप के रूप में संग्रह में लोहे के हैंडल वाले कांस्य दर्पण का उपयोग करते हुए, तिब्बत संग्रहालय ने सांस्कृतिक और रचनात्मक उत्पादों, वर्चुअल आईपी और ब्रांड नियोजन कार्यों को इकट्ठा करने के लिए एक सांस्कृतिक और रचनात्मक उत्पाद डिजाइन प्रतियोगिता शुरू की। जमा करने की अवधि 1 जनवरी से 31 मार्च 2027 तक है।"
+    },
+    "th": {
+     "title": "เปิดตัวการแข่งขันออกแบบผลิตภัณฑ์เชิงวัฒนธรรมและความคิดสร้างสรรค์ของพิพิธภัณฑ์ทิเบต",
+     "summary": "พิพิธภัณฑ์ทิเบตใช้กระจกทองแดงด้ามเหล็กในคอลเลกชั่นต้นแบบ โดยเปิดตัวการแข่งขันออกแบบผลิตภัณฑ์เชิงวัฒนธรรมและความคิดสร้างสรรค์ เพื่อรวบรวมผลิตภัณฑ์เชิงวัฒนธรรมและความคิดสร้างสรรค์ ทรัพย์สินทางปัญญาเสมือนจริง และงานวางแผนแบรนด์ ระยะเวลาการส่งคือตั้งแต่ 1 มกราคม ถึง 31 มีนาคม 2027"
+    },
+    "vi": {
+     "title": "Phát động cuộc thi thiết kế sản phẩm văn hóa và sáng tạo của Bảo tàng Tây Tạng",
+     "summary": "Sử dụng chiếc gương đồng có tay cầm bằng sắt trong bộ sưu tập làm nguyên mẫu, Bảo tàng Tây Tạng đã phát động cuộc thi thiết kế sản phẩm văn hóa và sáng tạo nhằm thu thập các sản phẩm văn hóa và sáng tạo, IP ảo và các công trình quy hoạch thương hiệu. Thời gian nộp hồ sơ là từ ngày 1 tháng 1 đến ngày 31 tháng 3 năm 2027."
+    },
+    "id": {
+     "title": "Kompetisi desain produk budaya dan kreatif Museum Tibet diluncurkan",
+     "summary": "Menggunakan cermin perunggu bergagang besi dalam koleksinya sebagai prototipe, Museum Tibet meluncurkan kompetisi desain produk budaya dan kreatif untuk mengumpulkan produk budaya dan kreatif, kekayaan intelektual virtual, dan karya perencanaan merek. Periode penyerahan mulai 1 Januari hingga 31 Maret 2027."
+    },
+    "tr": {
+     "title": "Tibet Müzesi kültürel ve yaratıcı ürün tasarımı yarışması başladı",
+     "summary": "Koleksiyonda yer alan demir saplı bronz aynayı prototip olarak kullanan Tibet Müzesi, kültürel ve yaratıcı ürünler, sanal fikri mülkiyet ve marka planlama çalışmalarını toplamak amacıyla kültürel ve yaratıcı ürün tasarımı yarışması başlattı. Başvuru süresi 1 Ocak - 31 Mart 2027 arasındadır."
+    },
+    "nl": {
+     "title": "Tibet Museum culturele en creatieve productontwerpwedstrijd gelanceerd",
+     "summary": "Met de bronzen spiegel met ijzeren handvat uit de collectie als prototype lanceerde het Tibet Museum een ​​culturele en creatieve productontwerpwedstrijd om culturele en creatieve producten, virtuele IP en merkplanningswerken te verzamelen. De indienperiode loopt van 1 januari tot en met 31 maart 2027."
+    },
+    "pl": {
+     "title": "Ogłoszono konkurs na projekt produktu kulturalnego i kreatywnego Muzeum Tybetu",
+     "summary": "Wykorzystując znajdujące się w kolekcji lustro z brązu z żelazną rączką jako prototyp, Muzeum Tybetu ogłosiło konkurs na projekt produktu kulturalnego i kreatywnego, którego celem jest zebranie produktów kulturalnych i kreatywnych, wirtualnego adresu IP oraz prac nad planowaniem marki. Termin składania wniosków trwa od 1 stycznia do 31 marca 2027 r."
+    },
+    "sv": {
+     "title": "Tibet Museums kulturella och kreativa produktdesigntävling lanserades",
+     "summary": "Med hjälp av den järnhandtagna bronsspegeln i samlingen som prototyp lanserade Tibet Museum en kulturell och kreativ produktdesigntävling för att samla in kulturella och kreativa produkter, virtuella IP och varumärkesplanering. Inlämningsperioden är från 1 januari till 31 mars 2027."
+    },
+    "he": {
+     "title": "תחרות עיצוב מוצר תרבותי ויצירתי של מוזיאון טיבט יצאה לדרך",
+     "summary": "באמצעות מראת הברונזה בעלת ידית הברזל באוסף כאב-טיפוס, מוזיאון טיבט פתח בתחרות עיצוב מוצר תרבותי ויצירתי לאיסוף מוצרים תרבותיים ויצירתיים, IP וירטואלי ועבודות תכנון מותג. תקופת ההגשה היא מ-1 בינואר עד 31 במרץ, 2027."
+    }
+   }
+  },
+  {
+   "id": "thangka-school-2026",
+   "date": "2026-12-22",
+   "category": "craft",
+   "image": "assets/images/story/thangka.webp",
+   "tib": "ཐང་གའི་སློབ་གྲྭ།",
+   "source": "中国西藏新闻网 · 西藏日报客户端",
+   "url": "https://www.xzxw.com/xw/2026-12/22/content_6985379.html",
+   "loc": {
+    "zh": {
+     "title": "西藏拉萨：公益沃土育新人 唐卡薪火传高原",
+     "summary": "象藏艺术学校毕业典礼在拉萨举行。学校坚持公益育人，采用七年制培养模式，开设唐卡理论、绘画、藏文书法与颜料调制等课程，已累计培养近百名唐卡画师。"
+    },
+    "en": {
+     "title": "Lhasa: A public school keeps the Thangka flame alive",
+     "summary": "The graduation ceremony of Xiangzang Art School was held in Lhasa. The school adheres to public welfare education and adopts a seven-year training model. It offers courses such as Thangka theory, painting, Tibetan calligraphy and pigment preparation, and has trained nearly a hundred Thangka painters."
+    },
+    "es": {
+     "title": "Lhasa, Tíbet: suelo fértil para la filantropía para educar nuevos talentos, el fuego Thangka se extiende a la meseta",
+     "summary": "La ceremonia de graduación de la Escuela de Arte Xiangzang se celebró en Lhasa. La escuela se adhiere a la educación de bienestar público y adopta un modelo de formación de siete años. Ofrece cursos como teoría Thangka, pintura, caligrafía tibetana y preparación de pigmentos, y ha formado a casi un centenar de pintores Thangka."
+    },
+    "fr": {
+     "title": "Lhassa, Tibet : terreau fertile pour la philanthropie visant à former de nouveaux talents, l'incendie du Thangka se propage au plateau",
+     "summary": "La cérémonie de remise des diplômes de l'école d'art de Xiangzang a eu lieu à Lhassa. L'école adhère à l'éducation sociale et adopte un modèle de formation de sept ans. Elle propose des cours tels que la théorie du Thangka, la peinture, la calligraphie tibétaine et la préparation des pigments, et a formé près d'une centaine de peintres Thangka."
+    },
+    "de": {
+     "title": "Lhasa, Tibet: Fruchtbarer Boden für Philanthropie zur Ausbildung neuer Talente, Thangka-Feuer breitet sich auf dem Plateau aus",
+     "summary": "Die Abschlussfeier der Xiangzang Art School fand in Lhasa statt. Die Schule orientiert sich an der Erziehung zum Gemeinwohl und wendet ein siebenjähriges Ausbildungsmodell an. Es bietet Kurse wie Thangka-Theorie, Malerei, tibetische Kalligraphie und Pigmentvorbereitung an und hat fast hundert Thangka-Maler ausgebildet."
+    },
+    "it": {
+     "title": "Lhasa, Tibet: Terreno fertile per la filantropia per educare nuovi talenti, il fuoco di Thangka si estende all’altopiano",
+     "summary": "La cerimonia di consegna dei diplomi alla Scuola d'Arte Xiangzang si è tenuta a Lhasa. La scuola aderisce all'educazione al welfare pubblico e adotta un modello formativo settennale. Offre corsi come teoria Thangka, pittura, calligrafia tibetana e preparazione dei pigmenti e ha formato quasi un centinaio di pittori Thangka."
+    },
+    "pt": {
+     "title": "Lhasa, Tibete: Solo fértil para a filantropia educar novos talentos, o fogo de Thangka se espalha pelo planalto",
+     "summary": "A cerimônia de formatura da Escola de Arte Xiangzang foi realizada em Lhasa. A escola adere à educação assistencial pública e adota um modelo de treinamento de sete anos. Oferece cursos como teoria Thangka, pintura, caligrafia tibetana e preparação de pigmentos, e treinou quase uma centena de pintores Thangka."
+    },
+    "ru": {
+     "title": "Лхаса, Тибет: Плодородная почва для благотворительности и воспитания новых талантов, огонь Тханка распространяется на плато",
+     "summary": "В Лхасе прошла церемония выпуска художественной школы Сянцзан. Школа придерживается принципа общественного благосостояния и использует семилетнюю модель обучения. Он предлагает такие курсы, как теория танка, живопись, тибетская каллиграфия и подготовка пигментов, и подготовил около сотни художников танка."
+    },
+    "ja": {
+     "title": "チベット・ラサ: 新たな才能を教育するための慈善活動に適した肥沃な土壌、タンカの火が高原に広がる",
+     "summary": "ラサ市で香蔵美術学校の卒業式が行われました。この学校は公共福祉教育を堅持しており、7 年間の訓練モデルを採用しています。タンカ理論、絵画、チベット書道、顔料の準備などのコースを提供しており、100人近くのタンカ画家を訓練してきました。"
+    },
+    "ko": {
+     "title": "티베트 라사: 새로운 인재를 양성하기 위한 자선 활동을 위한 비옥한 땅, 탕카의 불이 고원까지 번지다",
+     "summary": "라싸에서 향장예술학교 졸업식이 거행됐다. 학교는 공공 복지 교육을 고수하고 7년 훈련 모델을 채택합니다. 탕카 이론, 회화, 티베트 서예, 안료 준비 등의 강좌를 제공하고 거의 100명의 탕카 화가를 양성했습니다."
+    },
+    "ar": {
+     "title": "لاسا، التبت: تربة خصبة للعمل الخيري لتعليم المواهب الجديدة، ونيران الثانغكا تمتد إلى الهضبة",
+     "summary": "أقيم حفل تخرج مدرسة شيانغ تسانغ للفنون في لاسا. تلتزم المدرسة بتعليم الرعاية العامة وتتبنى نموذجًا تدريبيًا مدته سبع سنوات. ويقدم دورات مثل نظرية التانغكا، والرسم، والخط التبتي، وإعداد الصباغ، وقد قام بتدريب ما يقرب من مائة من رسامي التانغكا."
+    },
+    "hi": {
+     "title": "ल्हासा, तिब्बत: नई प्रतिभाओं को शिक्षित करने के लिए परोपकार के लिए उपजाऊ मिट्टी, थांगका की आग पठार तक फैल गई",
+     "summary": "ज़ियांगज़ैंग आर्ट स्कूल का स्नातक समारोह ल्हासा में आयोजित किया गया था। स्कूल लोक कल्याण शिक्षा का पालन करता है और सात साल का प्रशिक्षण मॉडल अपनाता है। यह थांगका सिद्धांत, चित्रकला, तिब्बती सुलेख और रंगद्रव्य तैयारी जैसे पाठ्यक्रम प्रदान करता है, और लगभग सौ थांगका चित्रकारों को प्रशिक्षित किया है।"
+    },
+    "th": {
+     "title": "ลาซา ทิเบต: ดินอุดมสมบูรณ์สำหรับการทำบุญเพื่อให้ความรู้แก่ผู้มีความสามารถใหม่ๆ ไฟทังกาลามไปยังที่ราบสูง",
+     "summary": "พิธีสำเร็จการศึกษาของโรงเรียนศิลปะ Xiangzang จัดขึ้นที่เมืองลาซา โรงเรียนยึดมั่นในการศึกษาด้านสวัสดิการสาธารณะและใช้รูปแบบการฝึกอบรมเจ็ดปี เปิดสอนหลักสูตรต่างๆ เช่น ทฤษฎีทังกา การวาดภาพ การประดิษฐ์ตัวอักษรทิเบต และการเตรียมสี และได้ฝึกอบรมจิตรกรทังกาเกือบร้อยคน"
+    },
+    "vi": {
+     "title": "Lhasa, Tây Tạng: Mảnh đất từ ​​thiện đào tạo nhân tài mới, lửa Thangka lan tới cao nguyên",
+     "summary": "Lễ tốt nghiệp của Trường Nghệ thuật Xiangzang được tổ chức tại Lhasa. Trường tuân thủ giáo dục phúc lợi công cộng và áp dụng mô hình đào tạo 7 năm. Nó cung cấp các khóa học như lý thuyết Thangka, hội họa, thư pháp Tây Tạng và chuẩn bị bột màu, đồng thời đã đào tạo gần một trăm họa sĩ Thangka."
+    },
+    "id": {
+     "title": "Lhasa, Tibet: Tanah subur bagi filantropi untuk mendidik talenta baru, api Thangka menyebar ke dataran tinggi",
+     "summary": "Upacara wisuda Sekolah Seni Xiangzang diadakan di Lhasa. Sekolah menganut pendidikan kesejahteraan masyarakat dan mengadopsi model pelatihan tujuh tahun. Ia menawarkan kursus seperti teori Thangka, lukisan, kaligrafi Tibet dan persiapan pigmen, dan telah melatih hampir seratus pelukis Thangka."
+    },
+    "tr": {
+     "title": "Lhasa, Tibet: Yeni yeteneklerin yetiştirilmesine yönelik hayırseverlik için verimli toprak, Thangka yangını platoya yayılıyor",
+     "summary": "Xiangzang Sanat Okulu'nun mezuniyet töreni Lhasa'da düzenlendi. Okul, kamu refahı eğitimine bağlı kalıyor ve yedi yıllık bir eğitim modelini benimsiyor. Thangka teorisi, resim, Tibet kaligrafisi ve pigment hazırlığı gibi dersler sunan kurum, yüze yakın Thangka ressamını eğitmiştir."
+    },
+    "nl": {
+     "title": "Lhasa, Tibet: Vruchtbare bodem voor filantropie om nieuwe talenten op te leiden, Thangka-vuur verspreidt zich naar het plateau",
+     "summary": "De diploma-uitreiking van de Xiangzang Art School vond plaats in Lhasa. De school houdt zich aan openbaar welzijnsonderwijs en hanteert een zevenjarig opleidingsmodel. Het biedt cursussen zoals Thangka-theorie, schilderen, Tibetaanse kalligrafie en pigmentvoorbereiding, en heeft bijna honderd Thangka-schilders opgeleid."
+    },
+    "pl": {
+     "title": "Lhasa, Tybet: Żyzna gleba dla filantropii mającej na celu kształcenie nowych talentów, ogień Thangki rozprzestrzenia się na płaskowyż",
+     "summary": "W Lhasie odbyła się ceremonia zakończenia szkoły artystycznej Xiangzang. Szkoła przestrzega edukacji społecznej i przyjmuje siedmioletni model szkolenia. Oferuje kursy takie jak teoria Thangka, malarstwo, kaligrafia tybetańska i przygotowanie pigmentu, a także przeszkoliła prawie stu malarzy Thangka."
+    },
+    "sv": {
+     "title": "Lhasa, Tibet: Fruktbar jord för filantropi för att utbilda nya talanger, Thangka eld sprider sig till platån",
+     "summary": "Avslutningsceremonin för Xiangzang Art School hölls i Lhasa. Skolan följer offentlig välfärdsutbildning och antar en sjuårig utbildningsmodell. Den erbjuder kurser som Thangka-teori, måleri, tibetansk kalligrafi och pigmentberedning och har utbildat nästan hundra Thangka-målare."
+    },
+    "he": {
+     "title": "להסה, טיבט: אדמה פורייה לפילנתרופיה כדי לחנך כישרונות חדשים, אש תאנגקה מתפשטת לרמה",
+     "summary": "טקס הסיום של בית הספר לאמנות שיאנגזאנג נערך בלהסה. בית הספר מקפיד על חינוך לרווחה ציבורית ומאמץ מודל הכשרה בן שבע שנים. היא מציעה קורסים כמו תורת תאנגקה, ציור, קליגרפיה טיבטית והכנת פיגמנטים, והכשירה כמעט מאה ציירי תאנגקה."
+    }
+   }
+  },
+  {
+   "id": "heritage-recorder-2026",
+   "date": "2026-12-25",
+   "category": "heritage",
+   "image": "assets/images/craft/weaving.webp",
+   "tib": "ནང་བསྟན་གྱི་རིག་གནས།",
+   "source": "中国西藏新闻网 · 西藏商报",
+   "url": "https://www.xzxw.com/xw/xzyw/2026-12/25/content_6986322.html",
+   "loc": {
+    "zh": {
+     "title": "张召玛吉：高原田野上的非遗记录者",
+     "summary": "她带领团队深入乡村、牧区与边境县域，开展非遗普查、口述史采集与文化数据库建设，用影像与文字记录传统技艺和传承人的真实生活。"
+    },
+    "en": {
+     "title": "Zhang Zhaomaji: Documenting living heritage across the plateau",
+     "summary": "She led the team to go deep into rural areas, pastoral areas and border counties to carry out intangible cultural heritage census, oral history collection and cultural database construction, using images and words to record traditional skills and the real lives of their inheritors."
+    },
+    "es": {
+     "title": "Zhang Zhaomaji: registrador del patrimonio cultural inmaterial en los campos de la meseta",
+     "summary": "Ella dirigió el equipo para profundizar en áreas rurales, áreas pastorales y condados fronterizos para llevar a cabo censos del patrimonio cultural intangible, recopilación de historia oral y construcción de bases de datos culturales, utilizando imágenes y palabras para registrar las habilidades tradicionales y las vidas reales de sus herederos."
+    },
+    "fr": {
+     "title": "Zhang Zhaomaji : Enregistreur du patrimoine culturel immatériel sur les champs du plateau",
+     "summary": "Elle a conduit l'équipe à approfondir les zones rurales, les zones pastorales et les comtés frontaliers pour réaliser un recensement du patrimoine culturel immatériel, une collecte d'histoire orale et la construction de bases de données culturelles, en utilisant des images et des mots pour enregistrer les compétences traditionnelles et la vie réelle de leurs héritiers."
+    },
+    "de": {
+     "title": "Zhang Zhaomaji: Aufzeichner des immateriellen Kulturerbes auf den Plateaufeldern",
+     "summary": "Sie führte das Team dazu, tief in ländliche Gebiete, Weidegebiete und Grenzbezirke vorzudringen, um eine Zählung des immateriellen Kulturerbes, eine Sammlung mündlicher Überlieferungen und den Aufbau einer Kulturdatenbank durchzuführen und dabei Bilder und Wörter zu verwenden, um traditionelle Fertigkeiten und das wirkliche Leben ihrer Erben aufzuzeichnen."
+    },
+    "it": {
+     "title": "Zhang Zhaomaji: registratore del patrimonio culturale immateriale sui campi dell'altopiano",
+     "summary": "Ha guidato il team ad approfondire le aree rurali, le aree pastorali e le contee di confine per effettuare il censimento del patrimonio culturale immateriale, la raccolta di storia orale e la costruzione di database culturali, utilizzando immagini e parole per registrare le abilità tradizionali e la vita reale dei loro eredi."
+    },
+    "pt": {
+     "title": "Zhang Zhaomaji: Registrador do patrimônio cultural imaterial nos campos do planalto",
+     "summary": "Ela liderou a equipa a aprofundar-se nas zonas rurais, zonas pastoris e condados fronteiriços para realizar o censo do património cultural imaterial, a recolha de história oral e a construção de bases de dados culturais, utilizando imagens e palavras para registar as habilidades tradicionais e a vida real dos seus herdeiros."
+    },
+    "ru": {
+     "title": "Чжан Чжаомаджи: регистратор нематериального культурного наследия на полях плато",
+     "summary": "Она возглавила команду, которая проникла в сельские районы, пасторальные районы и приграничные округа для проведения переписи нематериального культурного наследия, сбора устной истории и создания баз данных о культуре, используя изображения и слова для записи традиционных навыков и реальной жизни их наследников."
+    },
+    "ja": {
+     "title": "張昭マジ：高原の無形文化遺産の記録者",
+     "summary": "彼女はチームを率い、農村地域、牧畜地域、国境郡まで深く入り込み、無形文化遺産の国勢調査、オーラルヒストリーの収集、文化データベースの構築を実施し、画像と言葉を使って伝統的な技術とその継承者の実際の生活を記録した。"
+    },
+    "ko": {
+     "title": "장자오마지(張趙羲): 고원지대 무형문화유산 기록자",
+     "summary": "그녀는 팀을 이끌고 농촌 지역, 목축 지역, 국경 지역으로 깊숙이 들어가 무형 문화 유산 인구 조사, 구전 역사 수집, 문화 데이터베이스 구축을 수행했으며 이미지와 단어를 사용하여 전통 기술과 상속자의 실제 생활을 기록했습니다."
+    },
+    "ar": {
+     "title": "تشانغ تشاوماجي: مسجل التراث الثقافي غير المادي في حقول الهضبة",
+     "summary": "وقادت الفريق للتعمق في المناطق الريفية والمناطق الرعوية والمقاطعات الحدودية لإجراء إحصاء للتراث الثقافي غير المادي وجمع التاريخ الشفهي وإنشاء قاعدة بيانات ثقافية، باستخدام الصور والكلمات لتسجيل المهارات التقليدية والحياة الحقيقية لورثتها."
+    },
+    "hi": {
+     "title": "झांग झाओमाजी: पठारी क्षेत्रों पर अमूर्त सांस्कृतिक विरासत का रिकॉर्डर",
+     "summary": "उन्होंने पारंपरिक कौशल और उनके उत्तराधिकारियों के वास्तविक जीवन को रिकॉर्ड करने के लिए छवियों और शब्दों का उपयोग करते हुए, अमूर्त सांस्कृतिक विरासत जनगणना, मौखिक इतिहास संग्रह और सांस्कृतिक डेटाबेस निर्माण को अंजाम देने के लिए ग्रामीण क्षेत्रों, देहाती क्षेत्रों और सीमावर्ती काउंटियों में गहराई तक जाने के लिए टीम का नेतृत्व किया।"
+    },
+    "th": {
+     "title": "จาง จ้าวมาจี: ผู้บันทึกมรดกทางวัฒนธรรมที่จับต้องไม่ได้บนทุ่งราบ",
+     "summary": "เธอนำทีมเจาะลึกเข้าไปในพื้นที่ชนบท พื้นที่อภิบาล และเขตชายแดน เพื่อดำเนินการสำรวจสำมะโนมรดกทางวัฒนธรรมที่จับต้องไม่ได้ การรวบรวมประวัติศาสตร์บอกเล่า และการสร้างฐานข้อมูลทางวัฒนธรรม โดยใช้รูปภาพและคำพูดเพื่อบันทึกทักษะดั้งเดิมและชีวิตจริงของผู้สืบทอด"
+    },
+    "vi": {
+     "title": "Zhang Zhaomaji: Người ghi chép di sản văn hóa phi vật thể trên cánh đồng cao nguyên",
+     "summary": "Bà dẫn đầu đoàn đi sâu vào các vùng nông thôn, vùng đồng quê và các huyện biên giới để thực hiện điều tra di sản văn hóa phi vật thể, sưu tầm lịch sử truyền miệng và xây dựng cơ sở dữ liệu văn hóa, sử dụng hình ảnh, ngôn từ để ghi lại kỹ năng truyền thống và cuộc sống thực tế của những người kế thừa."
+    },
+    "id": {
+     "title": "Zhang Zhaomaji: Pencatat warisan budaya takbenda di dataran tinggi",
+     "summary": "Dia memimpin tim untuk pergi jauh ke daerah pedesaan, daerah pastoral dan daerah perbatasan untuk melakukan sensus warisan budaya takbenda, pengumpulan sejarah lisan dan konstruksi basis data budaya, menggunakan gambar dan kata-kata untuk mencatat keterampilan tradisional dan kehidupan nyata para pewarisnya."
+    },
+    "tr": {
+     "title": "Zhang Zhaomaji: Plato alanlarındaki somut olmayan kültürel mirasın kaydedicisi",
+     "summary": "Ekibin, geleneksel becerileri ve mirasçılarının gerçek yaşamlarını kaydetmek için görseller ve kelimeler kullanarak somut olmayan kültürel miras sayımı, sözlü tarih koleksiyonu ve kültürel veri tabanı oluşturma işlemlerini yürütmek üzere kırsal alanların, pastoral alanların ve sınır ilçelerinin derinliklerine inmesine öncülük etti."
+    },
+    "nl": {
+     "title": "Zhang Zhaomaji: Recorder van immaterieel cultureel erfgoed op de plateauvelden",
+     "summary": "Ze leidde het team om diep in landelijke gebieden, pastorale gebieden en grensprovincies te gaan om tellingen van immaterieel cultureel erfgoed, het verzamelen van mondelinge geschiedenis en het opbouwen van culturele databases uit te voeren, waarbij ze beelden en woorden gebruikte om traditionele vaardigheden en de echte levens van hun erfgenamen vast te leggen."
+    },
+    "pl": {
+     "title": "Zhang Zhaomaji: Rejestrator niematerialnego dziedzictwa kulturowego na polach płaskowyżu",
+     "summary": "Poprowadziła zespół do zagłębienia się w obszary wiejskie, pasterskie i powiaty przygraniczne w celu przeprowadzenia spisu niematerialnego dziedzictwa kulturowego, gromadzenia historii mówionej i budowy baz danych o kulturze, wykorzystując obrazy i słowa do rejestrowania tradycyjnych umiejętności i prawdziwego życia ich spadkobierców."
+    },
+    "sv": {
+     "title": "Zhang Zhaomaji: Registrerare av immateriellt kulturarv på platåfälten",
+     "summary": "Hon ledde teamet att gå djupt in i landsbygdsområden, pastorala områden och gränslän för att genomföra en folkräkning av immateriella kulturarv, insamling av muntlig historia och konstruktion av kulturdatabas, med hjälp av bilder och ord för att registrera traditionella färdigheter och deras arvtagares verkliga liv."
+    },
+    "he": {
+     "title": "Zhang Zhaomaji: רושם של מורשת תרבותית בלתי מוחשית בשדות הרמה",
+     "summary": "היא הובילה את הצוות להיכנס עמוק לתוך אזורים כפריים, אזורים פסטורליים ומחוזות גבול כדי לבצע מפקד מורשת תרבותית בלתי מוחשית, איסוף היסטוריה בעל פה ובניית מסד נתונים תרבותי, תוך שימוש בתמונות ובמילים כדי לתעד את הכישורים המסורתיים ואת חייהם האמיתיים של יורשיהם."
+    }
+   }
+  },
+  {
+   "id": "zhanang-workshop-2026",
+   "date": "2026-12-25",
+   "category": "local",
+   "image": "assets/images/story/prayer-wheel.webp",
+   "tib": "ལག་བཟོའི་ཞིང་ལས།",
+   "source": "中国西藏新闻网",
+   "url": "https://www.xzxw.com/xw/xzyw/2026-12/25/content_6986299.html",
+   "loc": {
+    "zh": {
+     "title": "扎囊县残疾人就业基地：指尖有手艺 脚下有出路",
+     "summary": "扎囊县残疾人就业基地以手工技艺培训带动就业，让指尖的手艺成为生活的出路，也展现出手作在当代西藏的温暖力量。"
+    },
+    "en": {
+     "title": "Zhanang employment base: craftsmanship opens a new path",
+     "summary": "The Employment Base for Disabled Persons in Zhanang County promotes employment through handicrafts training, making fingertip crafts a way out of life, and also demonstrates the warm power of handicrafts in contemporary Tibet."
+    },
+    "es": {
+     "title": "Base de empleo para personas discapacitadas del condado de Zhanang: habilidades a su alcance y una salida a sus pies",
+     "summary": "La Base de Empleo para Personas Discapacitadas en el condado de Zhanang promueve el empleo a través de la capacitación en artesanías, haciendo de la artesanía con la punta de los dedos una forma de salir de la vida, y también demuestra el cálido poder de la artesanía en el Tíbet contemporáneo."
+    },
+    "fr": {
+     "title": "Base d'emploi pour personnes handicapées du comté de Zhanang : des compétences à portée de main et une issue à vos pieds",
+     "summary": "La base d'emploi pour personnes handicapées du comté de Zhanang promeut l'emploi par le biais de la formation artisanale, faisant de l'artisanat du bout des doigts un moyen de sortir de la vie, et démontre également le pouvoir chaleureux de l'artisanat dans le Tibet contemporain."
+    },
+    "de": {
+     "title": "Beschäftigungsbasis für Menschen mit Behinderungen im Kreis Zhanang: Fähigkeiten zum Anfassen und ein Ausweg zu Ihren Füßen",
+     "summary": "Die Beschäftigungsbasis für Menschen mit Behinderungen im Kreis Zhanang fördert die Beschäftigung durch handwerkliche Ausbildung, macht Handarbeiten mit den Fingerspitzen zu einem Ausweg aus dem Leben und demonstriert auch die warme Kraft des Kunsthandwerks im heutigen Tibet."
+    },
+    "it": {
+     "title": "Base occupazionale per disabili della contea di Zhanang: competenze a portata di mano e una via d'uscita ai tuoi piedi",
+     "summary": "La Base per l'Impiego delle Persone Disabili nella Contea di Zhanang promuove l'occupazione attraverso la formazione artigianale, rendendo l'artigianato una via d'uscita dalla vita e dimostra anche il caldo potere dell'artigianato nel Tibet contemporaneo."
+    },
+    "pt": {
+     "title": "Base de Emprego do Condado de Zhanang para Pessoas com Deficiência: Habilidades ao seu alcance e uma saída aos seus pés",
+     "summary": "A Base de Emprego para Pessoas com Deficiência no condado de Zhanang promove o emprego através da formação em artesanato, tornando o artesanato na ponta dos dedos uma forma de escapar da vida, e também demonstra o poder caloroso do artesanato no Tibete contemporâneo."
+    },
+    "ru": {
+     "title": "База занятости для инвалидов округа Чжананг: навыки у вас под рукой и выход у ваших ног",
+     "summary": "База занятости для инвалидов в округе Чжананг способствует трудоустройству посредством обучения ремеслам, превращая рукоделие в образ жизни, а также демонстрирует теплую силу ремесел в современном Тибете."
+    },
+    "ja": {
+     "title": "樟南県障害者雇用基地: スキルはすぐに得られ、活路は足元にあります",
+     "summary": "樟南県の障害者雇用基地は、手工芸品の訓練を通じて雇用を促進し、指先工芸品を生活の手段とし、現代のチベットにおける手工芸品の温かい力を実証しています。"
+    },
+    "ko": {
+     "title": "자낭현 장애인 고용 기지: 손끝에서 기술을 익히고 발끝에서 탈출구를 찾을 수 있습니다",
+     "summary": "자낭 현의 장애인 고용 기지는 수공예 훈련을 통해 취업을 촉진하고 손끝 공예를 삶의 방식으로 만들고 현대 티베트에서 수공예의 따뜻한 힘을 보여줍니다."
+    },
+    "ar": {
+     "title": "قاعدة توظيف مقاطعة Zhanang للأشخاص ذوي الإعاقة: المهارات في متناول يدك وطريق للخروج عند قدميك",
+     "summary": "تعمل قاعدة توظيف الأشخاص ذوي الإعاقة في مقاطعة تشانانغ على تعزيز التوظيف من خلال التدريب على الحرف اليدوية، مما يجعل الحرف اليدوية وسيلة للخروج من الحياة، كما توضح أيضًا القوة الدافئة للحرف اليدوية في التبت المعاصرة."
+    },
+    "hi": {
+     "title": "विकलांग लोगों के लिए झानांग काउंटी रोजगार आधार: आपकी उंगलियों पर कौशल और आपके पैरों पर रास्ता",
+     "summary": "झानांग काउंटी में विकलांग व्यक्तियों के लिए रोजगार आधार हस्तशिल्प प्रशिक्षण के माध्यम से रोजगार को बढ़ावा देता है, फिंगरटिप शिल्प को जीवन का एक तरीका बनाता है, और समकालीन तिब्बत में हस्तशिल्प की गर्म शक्ति को भी प्रदर्शित करता है।"
+    },
+    "th": {
+     "title": "ฐานการจ้างงานสำหรับคนพิการของมณฑล Zhanang: ทักษะอยู่แค่เพียงปลายนิ้วสัมผัสและทางออกอยู่ที่เท้าของคุณ",
+     "summary": "ฐานการจ้างงานสำหรับคนพิการในเทศมณฑล Zhanang ส่งเสริมการจ้างงานผ่านการฝึกอบรมด้านหัตถกรรม ทำให้งานฝีมือจากปลายนิ้วกลายเป็นทางออกของชีวิต และยังแสดงให้เห็นถึงพลังอันอบอุ่นของหัตถกรรมในทิเบตร่วมสมัย"
+    },
+    "vi": {
+     "title": "Cơ sở việc làm cho người khuyết tật huyện Zhanang: Kỹ năng trong tầm tay và lối thoát dưới chân bạn",
+     "summary": "Cơ sở Việc làm cho Người khuyết tật ở Quận Zhanang thúc đẩy việc làm thông qua đào tạo nghề thủ công, biến nghề thủ công bằng ngón tay trở thành một lối thoát trong cuộc sống và cũng thể hiện sức mạnh ấm áp của nghề thủ công ở Tây Tạng đương đại."
+    },
+    "id": {
+     "title": "Basis Pekerjaan Kabupaten Zhanang untuk Penyandang Disabilitas: Keterampilan ada di ujung jari Anda dan jalan keluar ada di kaki Anda",
+     "summary": "Pangkalan Tenaga Kerja untuk Penyandang Disabilitas di Kabupaten Zhanang mempromosikan lapangan kerja melalui pelatihan kerajinan tangan, menjadikan kerajinan ujung jari sebagai jalan keluar dari kehidupan, dan juga menunjukkan kekuatan hangat kerajinan tangan di Tibet kontemporer."
+    },
+    "tr": {
+     "title": "Zhanang İlçesi Engelli Kişiler için İstihdam Merkezi: Beceriler parmaklarınızın ucunda ve çıkış yolu ayaklarınızın altında",
+     "summary": "Zhanang İlçesindeki Engelli Kişiler için İstihdam Merkezi, el sanatları eğitimi yoluyla istihdamı teşvik ediyor, parmak ucuyla yapılan el sanatlarını hayatın bir çıkış yolu haline getiriyor ve aynı zamanda çağdaş Tibet'te el sanatlarının sıcak gücünü gösteriyor."
+    },
+    "nl": {
+     "title": "Werkgelegenheidsbasis voor gehandicapten in Zhanang County: vaardigheden binnen handbereik en een uitweg aan uw voeten",
+     "summary": "De werkgelegenheidsbasis voor gehandicapten in de provincie Zhanang bevordert de werkgelegenheid door handwerktrainingen, waardoor handwerk een uitweg uit het leven wordt, en demonstreert ook de warme kracht van handwerk in het hedendaagse Tibet."
+    },
+    "pl": {
+     "title": "Baza zatrudnienia dla osób niepełnosprawnych w hrabstwie Zhanang: Umiejętności na wyciągnięcie ręki i wyjście naprzeciw Twoim stopom",
+     "summary": "Baza Zatrudnienia dla Osób Niepełnosprawnych w hrabstwie Zhanang promuje zatrudnienie poprzez szkolenia w zakresie rękodzieła, czyniąc rękodzieło sposobem na życie, a także demonstruje ciepłą moc rękodzieła we współczesnym Tybecie."
+    },
+    "sv": {
+     "title": "Zhanang County sysselsättningsbas för funktionshindrade: färdigheter till hands och en väg ut vid dina fötter",
+     "summary": "Sysselsättningsbasen för funktionshindrade i Zhanang County främjar sysselsättning genom hantverksträning, gör fingertoppshantverk till en väg ut ur livet och visar också den varma kraften hos hantverk i det moderna Tibet."
+    },
+    "he": {
+     "title": "בסיס תעסוקה של מחוז ז'אנג לנכים: מיומנויות בהישג ידך ודרך החוצה לרגליך",
+     "summary": "בסיס התעסוקה לאנשים עם מוגבלויות במחוז ז'נאנג מקדם תעסוקה באמצעות הכשרה במלאכת יד, מה שהופך את מלאכת האצבע למוצא מהחיים, וגם מדגים את הכוח החם של מלאכת יד בטיבט העכשווית."
+    }
+   }
+  },
+  {
+   "id": "nagqu-market-2026",
+   "date": "2026-12-25",
+   "category": "local",
+   "image": "assets/images/hero/lake.webp",
+   "tib": "གསར་འགྱུར་ཁྲོམ་ར།",
+   "source": "中国西藏新闻网",
+   "url": "https://www.xzxw.com/xw/xzyw/2026-12/25/content_6986298.html",
+   "loc": {
+    "zh": {
+     "title": "在展销会遇见鲜活新那曲",
+     "summary": "那曲特色产品展销活动亮相，集中展示高原牧区的特色物产、手作与文化，让更多人看见鲜活的高原生活。"
+    },
+    "en": {
+     "title": "Meeting a vibrant new Nagqu at the trade fair",
+     "summary": "Nagqu specialty product exhibition and sales activities were launched, focusing on the characteristic products, handicrafts and culture of the plateau pastoral area, allowing more people to see the vivid plateau life."
+    },
+    "es": {
+     "title": "Conozca el nuevo Nagqu en la feria",
+     "summary": "Se lanzaron actividades de exhibición y venta de productos especiales de Nagqu, centrándose en los productos, la artesanía y la cultura característicos de la zona pastoral de la meseta, lo que permitió que más personas pudieran ver la vívida vida de la meseta."
+    },
+    "fr": {
+     "title": "Rencontrez le nouveau Nagqu au salon",
+     "summary": "Des activités d'exposition et de vente de produits spécialisés de Nagqu ont été lancées, en se concentrant sur les produits caractéristiques, l'artisanat et la culture de la zone pastorale du plateau, permettant à davantage de personnes de voir la vie vivante du plateau."
+    },
+    "de": {
+     "title": "Lernen Sie den frischen neuen Nagqu auf der Messe kennen",
+     "summary": "Es wurden Ausstellungs- und Verkaufsaktivitäten für Spezialprodukte in Nagqu gestartet, die sich auf die charakteristischen Produkte, das Kunsthandwerk und die Kultur der Hirtenregion des Plateaus konzentrieren und es mehr Menschen ermöglichen, das lebendige Leben auf dem Plateau kennenzulernen."
+    },
+    "it": {
+     "title": "Incontra il nuovo Nagqu alla fiera",
+     "summary": "Sono state lanciate attività espositive e di vendita dei prodotti tipici di Nagqu, incentrate sui prodotti caratteristici, sull'artigianato e sulla cultura dell'area pastorale dell'altopiano, consentendo a più persone di vedere la vivida vita dell'altopiano."
+    },
+    "pt": {
+     "title": "Conheça o novo Nagqu na feira",
+     "summary": "Foram lançadas atividades de exposição e vendas de produtos especiais de Nagqu, com foco nos produtos característicos, no artesanato e na cultura da área pastoral do planalto, permitindo que mais pessoas vissem a vida vívida do planalto."
+    },
+    "ru": {
+     "title": "Встречайте новый Nagqu на выставке",
+     "summary": "Были начаты выставки и продажи специализированной продукции Нагку, в которых основное внимание уделялось характерным продуктам, ремеслам и культуре пасторальной территории плато, что позволило большему количеству людей увидеть яркую жизнь плато."
+    },
+    "ja": {
+     "title": "見本市で新鮮なナクチュに会いましょう",
+     "summary": "高原牧畜地帯の特色ある製品、手工芸品、文化に焦点を当てたナクチュ特産品の展示販売活動を開始し、より多くの人に生き生きとした高原の暮らしを見てもらえるようにした。"
+    },
+    "ko": {
+     "title": "무역 박람회에서 신선하고 새로운 Nagqu를 만나보세요",
+     "summary": "나그취(Nagqu) 특산품 전시 및 판매 활동이 시작되었으며, 고원 전원 지역의 특징적인 제품, 수공예품 및 문화에 초점을 맞춰 더 많은 사람들이 생생한 고원 생활을 볼 수 있도록 했습니다."
+    },
+    "ar": {
+     "title": "تعرف على Nagqu الجديد في المعرض التجاري",
+     "summary": "تم إطلاق معرض المنتجات المتخصصة وأنشطة المبيعات في Nagqu، مع التركيز على المنتجات المميزة والحرف اليدوية والثقافة في منطقة الهضبة الرعوية، مما يسمح لمزيد من الناس برؤية حياة الهضبة المفعمة بالحيوية."
+    },
+    "hi": {
+     "title": "व्यापार मेले में ताज़ा नए नागकू से मिलें",
+     "summary": "पठारी देहाती क्षेत्र के विशिष्ट उत्पादों, हस्तशिल्प और संस्कृति पर ध्यान केंद्रित करते हुए, नागकू विशेष उत्पाद प्रदर्शनी और बिक्री गतिविधियाँ शुरू की गईं, जिससे अधिक लोगों को जीवंत पठारी जीवन देखने की अनुमति मिली।"
+    },
+    "th": {
+     "title": "พบกับ Nagqu ใหม่ล่าสุดที่งานแสดงสินค้า",
+     "summary": "มีการเปิดตัวนิทรรศการผลิตภัณฑ์พิเศษและกิจกรรมการขาย Nagqu โดยมุ่งเน้นไปที่ผลิตภัณฑ์ที่มีลักษณะเฉพาะ งานฝีมือ และวัฒนธรรมของพื้นที่อภิบาลที่ราบสูง ทำให้ผู้คนจำนวนมากขึ้นได้เห็นชีวิตที่สดใสบนที่ราบสูง"
+    },
+    "vi": {
+     "title": "Gặp gỡ Nagqu mới tại hội chợ thương mại",
+     "summary": "Các hoạt động triển lãm và bán sản phẩm đặc sản Nagqu được triển khai, tập trung vào các sản phẩm đặc trưng, ​​​​thủ công mỹ nghệ và văn hóa của vùng mục vụ cao nguyên, giúp nhiều người hơn có thể nhìn thấy cuộc sống sống động của cao nguyên."
+    },
+    "id": {
+     "title": "Temui Nagqu baru di pameran perdagangan",
+     "summary": "Pameran dan aktivitas penjualan produk khusus Nagqu diluncurkan, dengan fokus pada produk khas, kerajinan tangan, dan budaya kawasan pastoral dataran tinggi, memungkinkan lebih banyak orang untuk melihat kehidupan dataran tinggi yang hidup."
+    },
+    "tr": {
+     "title": "Ticaret fuarında yeni Nagqu ile tanışın",
+     "summary": "Yayla pastoral alanının karakteristik ürünlerine, el sanatlarına ve kültürüne odaklanan Nagqu özel ürün sergisi ve satış faaliyetleri başlatılarak daha fazla kişinin canlı yayla yaşamını görmesine olanak sağlandı."
+    },
+    "nl": {
+     "title": "Maak kennis met de frisse nieuwe Nagqu op de beurs",
+     "summary": "Er werden tentoonstellings- en verkoopactiviteiten voor speciale producten van Nagqu gelanceerd, waarbij de nadruk lag op de karakteristieke producten, handwerk en cultuur van het pastorale gebied op het plateau, waardoor meer mensen het levendige leven op het plateau konden zien."
+    },
+    "pl": {
+     "title": "Poznaj nowego, świeżego Nagqu na targach",
+     "summary": "Rozpoczęto wystawę i sprzedaż specjalistycznych produktów Nagqu, koncentrując się na charakterystycznych produktach, rękodziele i kulturze obszaru pasterskiego na płaskowyżu, dzięki czemu więcej osób mogło zobaczyć żywe życie na płaskowyżu."
+    },
+    "sv": {
+     "title": "Möt den fräscha nya Nagqu på mässan",
+     "summary": "Nagqus specialproduktutställning och försäljningsaktiviteter inleddes, med fokus på de karakteristiska produkterna, hantverket och kulturen i platåpastorala området, vilket gör att fler människor kan se det livliga platålivet."
+    },
+    "he": {
+     "title": "הכירו את Nagqu החדש והטרי ביריד הסחר",
+     "summary": "הושקו פעילויות תערוכות ומוצרים מיוחדים של Nagqu, המתמקדות במוצרים האופייניים, במלאכת היד ובתרבות של האזור הפסטורלי של הרמה, מה שמאפשר ליותר אנשים לראות את חיי הרמה התוססים."
+    }
+   }
+  },
+  {
+   "id": "lhasa-river-2026",
+   "date": "2026-12-23",
+   "category": "ecology",
+   "image": "assets/images/nature/tibetan-range.webp",
+   "tib": "གཙང་པོའི་ཁོར་ཡུག",
+   "source": "中国西藏新闻网",
+   "url": "https://www.xzxw.com/xw/xzyw/2026-12/23/content_6985607.html",
+   "loc": {
+    "zh": {
+     "title": "拉萨河生态治理观察：吉曲碧水长流高原",
+     "summary": "拉萨河生态治理持续推进，碧水、湿地与两岸绿意共同构成高原城市的生态底色，也让人与自然和谐共生的故事不断延续。"
+    },
+    "en": {
+     "title": "Lhasa River ecology: clear waters flowing through the plateau",
+     "summary": "The ecological management of the Lhasa River continues to advance. The clear water, wetlands and greenery on both sides of the river together form the ecological background of the plateau city, and the story of harmonious coexistence between people and nature continues."
+    },
+    "es": {
+     "title": "Observación sobre la gestión ecológica del río Lhasa: meseta de Jiqu con agua clara y largo caudal.",
+     "summary": "La gestión ecológica del río Lhasa sigue avanzando. El agua clara, los humedales y la vegetación a ambos lados del río forman juntos el fondo ecológico de la ciudad de la meseta, y la historia de convivencia armoniosa entre las personas y la naturaleza continúa."
+    },
+    "fr": {
+     "title": "Observation sur la gestion écologique de la rivière Lhassa : Plateau de Jiqu aux eaux claires et au long débit",
+     "summary": "La gestion écologique du fleuve Lhassa continue de progresser. L'eau claire, les zones humides et la verdure des deux côtés de la rivière forment ensemble le fond écologique de la ville du plateau, et l'histoire de la coexistence harmonieuse entre l'homme et la nature se poursuit."
+    },
+    "de": {
+     "title": "Beobachtung zum ökologischen Management des Lhasa-Flusses: Jiqu-Plateau mit klarem Wasser und langer Strömung",
+     "summary": "Das ökologische Management des Lhasa-Flusses schreitet weiter voran. Das klare Wasser, die Feuchtgebiete und das Grün auf beiden Seiten des Flusses bilden zusammen den ökologischen Hintergrund der Plateaustadt und die Geschichte des harmonischen Zusammenlebens zwischen Mensch und Natur geht weiter."
+    },
+    "it": {
+     "title": "Osservazione sulla gestione ecologica del fiume Lhasa: Altopiano del Jiqu con acqua limpida e flusso lungo",
+     "summary": "La gestione ecologica del fiume Lhasa continua a progredire. L'acqua limpida, le zone umide e il verde su entrambi i lati del fiume formano insieme lo sfondo ecologico della città dell'altopiano e la storia di convivenza armoniosa tra le persone e la natura continua."
+    },
+    "pt": {
+     "title": "Observação sobre a gestão ecológica do Rio Lhasa: Planalto Jiqu com águas claras e fluxo longo",
+     "summary": "A gestão ecológica do Rio Lhasa continua a avançar. As águas límpidas, os pântanos e a vegetação de ambas as margens do rio formam juntos o pano de fundo ecológico da cidade do planalto, e a história de coexistência harmoniosa entre as pessoas e a natureza continua."
+    },
+    "ru": {
+     "title": "Наблюдение за экологическим управлением реки Лхаса: плато Цзицю с чистой водой и длинным течением.",
+     "summary": "Экологическое управление рекой Лхаса продолжает развиваться. Чистая вода, водно-болотные угодья и зелень по обе стороны реки вместе образуют экологический фон города на плато, и история гармоничного сосуществования людей и природы продолжается."
+    },
+    "ja": {
+     "title": "ラサ川の生態管理を視察：清流と長い流れを持つ吉曲高原",
+     "summary": "ラサ川の生態管理は進歩し続けている。川の両岸の清らかな水、湿地、緑が高原都市の生態学的背景を形成し、人と自然の共生の物語が続いています。"
+    },
+    "ko": {
+     "title": "라싸강 생태관리 관찰: 물이 맑고 유속이 긴 지곡고원",
+     "summary": "라싸 강의 생태학적 관리는 계속해서 발전하고 있습니다. 강 양쪽의 맑은 물과 습지, 녹지가 어우러져 고원 도시의 생태적 배경을 이루고, 사람과 자연의 조화로운 공존의 이야기가 이어진다."
+    },
+    "ar": {
+     "title": "ملاحظة حول الإدارة البيئية لنهر لاسا: هضبة جيتشيو بمياه صافية وتدفق طويل",
+     "summary": "تستمر الإدارة البيئية لنهر لاسا في التقدم. تشكل المياه الصافية والأراضي الرطبة والمساحات الخضراء على جانبي النهر معًا الخلفية البيئية لمدينة الهضبة، وتستمر قصة التعايش المتناغم بين الناس والطبيعة."
+    },
+    "hi": {
+     "title": "ल्हासा नदी के पारिस्थितिक प्रबंधन पर अवलोकन: साफ पानी और लंबे प्रवाह वाला जिकू पठार",
+     "summary": "ल्हासा नदी का पारिस्थितिक प्रबंधन लगातार आगे बढ़ रहा है। नदी के दोनों किनारों पर साफ पानी, आर्द्रभूमि और हरियाली मिलकर पठारी शहर की पारिस्थितिक पृष्ठभूमि बनाती है, और लोगों और प्रकृति के बीच सामंजस्यपूर्ण सह-अस्तित्व की कहानी जारी रहती है।"
+    },
+    "th": {
+     "title": "การสังเกตการณ์การจัดการนิเวศน์ของแม่น้ำลาซา: ที่ราบ Jiqu ที่มีน้ำใสและไหลยาว",
+     "summary": "การจัดการระบบนิเวศของแม่น้ำลาซายังคงก้าวหน้าต่อไป น้ำใส พื้นที่ชุ่มน้ำ และความเขียวขจีทั้งสองฝั่งของแม่น้ำรวมกันเป็นภูมิหลังทางนิเวศวิทยาของเมืองที่ราบสูง และเรื่องราวของการอยู่ร่วมกันอย่างกลมกลืนระหว่างผู้คนและธรรมชาติยังคงดำเนินต่อไป"
+    },
+    "vi": {
+     "title": "Quan sát quản lý sinh thái sông Lhasa: Cao nguyên Jiqu với nước trong và dòng chảy dài",
+     "summary": "Việc quản lý sinh thái sông Lhasa tiếp tục tiến bộ. Làn nước trong vắt, vùng đất ngập nước và cây xanh hai bên bờ sông cùng nhau tạo thành nền tảng sinh thái của thành phố cao nguyên, và câu chuyện chung sống hài hòa giữa con người và thiên nhiên vẫn tiếp tục."
+    },
+    "id": {
+     "title": "Observasi pengelolaan ekologi Sungai Lhasa: Dataran Tinggi Jiqu yang airnya jernih dan alirannya panjang",
+     "summary": "Pengelolaan ekologi Sungai Lhasa terus mengalami kemajuan. Air jernih, lahan basah, dan tanaman hijau di kedua sisi sungai bersama-sama membentuk latar belakang ekologi kota dataran tinggi, dan kisah hidup berdampingan secara harmonis antara manusia dan alam terus berlanjut."
+    },
+    "tr": {
+     "title": "Lhasa Nehri'nin ekolojik yönetimine ilişkin gözlem: Temiz suya ve uzun akışa sahip Jiqu Platosu",
+     "summary": "Lhasa Nehri'nin ekolojik yönetimi ilerlemeye devam ediyor. Nehrin her iki yakasındaki berrak sular, sulak alanlar ve yeşillikler bir araya gelerek yayla kentinin ekolojik arka planını oluştururken, insan ve doğanın uyumlu bir arada yaşama hikayesi devam ediyor."
+    },
+    "nl": {
+     "title": "Observatie over het ecologische beheer van de Lhasa-rivier: Jiqu-plateau met helder water en lange stroming",
+     "summary": "Het ecologische beheer van de Lhasa-rivier blijft vooruitgang boeken. Het heldere water, de wetlands en het groen aan beide zijden van de rivier vormen samen de ecologische achtergrond van de plateaustad, en het verhaal van harmonieus samenleven tussen mens en natuur gaat verder."
+    },
+    "pl": {
+     "title": "Obserwacja dotycząca ekologicznego zarządzania rzeką Lhasa: Płaskowyż Jiqu z czystą wodą i długim przepływem",
+     "summary": "Zarządzanie ekologiczne rzeką Lhasą stale się rozwija. Czysta woda, tereny podmokłe i zieleń po obu stronach rzeki razem tworzą ekologiczne tło miasta na płaskowyżu, a historia harmonijnego współistnienia ludzi i przyrody trwa nadal."
+    },
+    "sv": {
+     "title": "Observation om den ekologiska förvaltningen av floden Lhasa: Jiqu-platån med klart vatten och långt flöde",
+     "summary": "Den ekologiska förvaltningen av Lhasafloden fortsätter att utvecklas. Det klara vattnet, våtmarkerna och grönskan på båda sidor om floden bildar tillsammans platåstadens ekologiska bakgrund och historien om harmonisk samexistens mellan människor och natur fortsätter."
+    },
+    "he": {
+     "title": "תצפית על הניהול האקולוגי של נהר להסה: רמת Jiqu עם מים צלולים וזרימה ארוכה",
+     "summary": "הניהול האקולוגי של נהר להסה ממשיך להתקדם. המים הצלולים, שטחי הביצות והירוק משני צדי הנהר יוצרים יחד את הרקע האקולוגי של עיר הרמה, וסיפור הדו-קיום ההרמוני בין האדם לטבע נמשך."
+    }
+   }
+  },
+  {
+   "id": "butter-lamp-festival-2026",
+   "date": "2026-12-08",
+   "category": "culture",
+   "image": "assets/images/story/lamps.webp",
+   "tib": "མར་མེའི་དུས་ཆེན།",
+   "source": "Tibet.cn · Culture",
+   "url": "http://eng.tibet.cn/en/culture/202612/t20261208_8078378.html",
+   "loc": {
+    "zh": {
+     "title": "甘丹寺举行燃灯节 传统方式纪念宗喀巴大师",
+     "summary": "甘丹寺举行燃灯节，僧俗民众以点燃酥油灯等传统方式纪念宗喀巴大师，灯火在高原冬夜汇聚成温暖的祈愿。"
+    },
+    "en": {
+     "title": "Ganden Monastery marks Butter Lamp Festival in traditional ways",
+     "summary": "Ganden Monastery held the Lantern Festival, and monks and laypeople commemorated Master Tsongkhapa in traditional ways such as lighting butter lamps. The lights gathered together to form warm prayers on the winter night on the plateau."
+    },
+    "es": {
+     "title": "El monasterio de Ganden celebra el Festival de los Faroles para conmemorar a Lama Tsongkhapa de manera tradicional",
+     "summary": "El monasterio de Ganden celebró el Festival de los Faroles, y monjes y laicos conmemoraron al Maestro Tsongkhapa de maneras tradicionales, como encendiendo lámparas de mantequilla. Las luces se juntaron para formar cálidas oraciones en la noche de invierno en la meseta."
+    },
+    "fr": {
+     "title": "Le monastère de Ganden organise un festival des lanternes pour commémorer Lama Tsongkhapa de manière traditionnelle",
+     "summary": "Le monastère de Ganden a organisé le Festival des Lanternes, et les moines et les laïcs ont commémoré Maître Tsongkhapa de manière traditionnelle, en allumant des lampes à beurre. Les lumières se sont rassemblées pour former de chaleureuses prières lors de la nuit d'hiver sur le plateau."
+    },
+    "de": {
+     "title": "Das Kloster Ganden veranstaltet auf traditionelle Weise ein Laternenfest zum Gedenken an Lama Tsongkhapa",
+     "summary": "Im Kloster Ganden fand das Laternenfest statt, und Mönche und Laien gedachten des Meisters Tsongkhapa auf traditionelle Weise, beispielsweise durch das Anzünden von Butterlampen. In der Winternacht auf dem Plateau versammelten sich die Lichter zu warmen Gebeten."
+    },
+    "it": {
+     "title": "Il Monastero di Ganden organizza il Festival delle Lanterne per commemorare Lama Tsongkhapa in modo tradizionale",
+     "summary": "Il Monastero di Ganden ha tenuto il Festival delle Lanterne e monaci e laici hanno commemorato il Maestro Tsongkhapa in modi tradizionali, come accendendo lampade al burro. Le luci si riunivano per formare calde preghiere nella notte invernale sull'altopiano."
+    },
+    "pt": {
+     "title": "Mosteiro de Ganden realiza Festival das Lanternas para comemorar Lama Tsongkhapa de maneira tradicional",
+     "summary": "O Mosteiro de Ganden realizou o Festival das Lanternas, e monges e leigos homenagearam o Mestre Tsongkhapa de maneiras tradicionais, como acender lamparinas de manteiga. As luzes se reuniram para formar orações calorosas na noite de inverno no planalto."
+    },
+    "ru": {
+     "title": "Монастырь Ганден проводит Фестиваль фонарей в память о Ламе Цонкапе традиционным способом",
+     "summary": "В монастыре Ганден проводился Фестиваль фонарей, а монахи и миряне почтили память Мастера Цонкапы традиционными способами, например, зажгли масляные лампы. Огни собрались вместе, образуя теплые молитвы зимней ночью на плато."
+    },
+    "ja": {
+     "title": "ガンデン僧院が伝統的な方法でラマ・ツォンカパを追悼するランタンフェスティバルを開催",
+     "summary": "ガンデン僧院ではランタンフェスティバルが開催され、僧侶と信徒がバターランプを灯すなどの伝統的な方法でツォンカパ師を偲んだ。光が集まり、高原の冬の夜に温かな祈りが生まれました。"
+    },
+    "ko": {
+     "title": "Ganden Monastery에서는 Lama Tsongkhapa를 기념하기 위해 전통적인 방식으로 등불 축제를 개최합니다.",
+     "summary": "간덴 수도원에서는 등불 축제가 열렸고 승려와 재가자들은 버터 램프에 불을 붙이는 등 전통적인 방식으로 총카파 스승을 기념했습니다. 고원의 겨울밤, 빛들이 모여 따뜻한 기도를 펼친다."
+    },
+    "ar": {
+     "title": "يقيم دير غاندين مهرجان الفوانيس لإحياء ذكرى لاما تسونغكابا بالطريقة التقليدية",
+     "summary": "أقام دير غاندين مهرجان الفوانيس، وأحيى الرهبان والناس العاديون ذكرى المعلم تسونغكابا بطرق تقليدية مثل إضاءة مصابيح الزبدة. اجتمعت الأضواء لتشكل صلوات دافئة في ليلة الشتاء على الهضبة."
+    },
+    "hi": {
+     "title": "गैंडेन मठ पारंपरिक तरीके से लामा त्सोंगखापा की स्मृति में लालटेन महोत्सव आयोजित करता है",
+     "summary": "गैंडेन मठ ने लालटेन महोत्सव आयोजित किया, और भिक्षुओं और आम लोगों ने मक्खन के दीपक जलाने जैसे पारंपरिक तरीकों से मास्टर त्सोंगखापा को याद किया। पठार पर सर्दियों की रात में रोशनियाँ एक साथ एकत्रित होकर गर्म प्रार्थनाएँ करती थीं।"
+    },
+    "th": {
+     "title": "อารามกันเด็นจัดเทศกาลโคมไฟเพื่อรำลึกถึงพระลามะซองคาปาด้วยวิธีดั้งเดิม",
+     "summary": "อารามกันเด็นจัดเทศกาลโคมไฟ พระภิกษุและฆราวาสร่วมรำลึกถึงพระอาจารย์ซองคาปาด้วยวิธีดั้งเดิม เช่น การจุดโคมไฟเนย แสงไฟรวมตัวกันเพื่อสวดมนต์อย่างอบอุ่นในคืนฤดูหนาวบนที่ราบสูง"
+    },
+    "vi": {
+     "title": "Tu viện Ganden tổ chức Lễ hội đèn lồng để tưởng nhớ Lama Tsongkhapa theo cách truyền thống",
+     "summary": "Tu viện Ganden tổ chức Lễ hội đèn lồng, các tu sĩ và cư sĩ tưởng nhớ Đạo sư Tsongkhapa theo những cách truyền thống như thắp đèn bơ. Những ánh đèn tụ lại với nhau tạo thành những lời cầu nguyện ấm áp trong đêm đông trên cao nguyên."
+    },
+    "id": {
+     "title": "Biara Ganden mengadakan Festival Lentera untuk memperingati Lama Tsongkhapa dengan cara tradisional",
+     "summary": "Biara Ganden mengadakan Festival Lentera, dan para biksu serta umat awam memperingati Guru Tsongkhapa dengan cara tradisional seperti menyalakan lampu mentega. Cahaya berkumpul membentuk doa hangat di malam musim dingin di dataran tinggi."
+    },
+    "tr": {
+     "title": "Ganden Manastırı, Lama Tsongkhapa'yı geleneksel şekilde anmak için Fener Festivali düzenliyor",
+     "summary": "Ganden Manastırı, Fener Festivali'ni düzenledi ve keşişler ve sıradan insanlar, Üstat Tsongkhapa'yı tereyağlı kandiller yakmak gibi geleneksel yöntemlerle andılar. Işıklar bir araya gelerek kış gecesinde yaylada sıcak dualar oluşturdu."
+    },
+    "nl": {
+     "title": "Het Ganden-klooster organiseert Lantaarnfestival om Lama Tsongkhapa op traditionele wijze te herdenken",
+     "summary": "Het Ganden-klooster hield het Lantaarnfestival, en monniken en leken herdachten Meester Tsongkhapa op traditionele manieren, zoals het aansteken van boterlampen. De lichten kwamen samen om warme gebeden te vormen op de winternacht op het plateau."
+    },
+    "pl": {
+     "title": "W klasztorze Ganden odbywa się Festiwal Latarni, aby w tradycyjny sposób upamiętnić Lamę Tsongkhapę",
+     "summary": "W klasztorze Ganden odbyło się Święto Latarni, a mnisi i ludzie świeccy upamiętnili Mistrza Tsongkhapę w tradycyjny sposób, na przykład zapalając lampki maślane. W zimową noc na płaskowyżu światła zebrały się, aby odprawić ciepłe modlitwy."
+    },
+    "sv": {
+     "title": "Ganden-klostret håller Lantern Festival för att fira Lama Tsongkhapa på traditionellt sätt",
+     "summary": "Ganden-klostret höll lyktafestivalen, och munkar och lekmän firade mästaren Tsongkhapa på traditionella sätt som att tända smörlampor. Ljusen samlades för att bilda varma böner på vinternatten på platån."
+    },
+    "he": {
+     "title": "מנזר גנדן מקיים את פסטיבל הפנסים להנצחת לאמה טסונגקאפה בדרך מסורתית",
+     "summary": "מנזר גנדן ערך את פסטיבל הפנסים, ונזירים והדיוטות הנציחו את המאסטר טסונגקאפה בדרכים מסורתיות כמו הדלקת מנורות חמאה. האורות התאספו יחד כדי ליצור תפילות חמות בליל החורף על הרמה."
+    }
+   }
+  }
+ ]
+}
