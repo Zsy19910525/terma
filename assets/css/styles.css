@@ -514,12 +514,12 @@ html[lang="zh-CN"] .pm-desc>.loc,html[lang="ja"] .pm-desc>.loc{font-family:var(-
 .pm-chip>.tib{font-size:.69rem;line-height:1.72;color:var(--gold-bright);font-weight:500;opacity:.9}
 .pm-chip>.loc{font-family:var(--font-body);font-size:.68rem;line-height:1.55;letter-spacing:.02em;color:#d6cab6}
 .pm-buy{margin-top:auto;padding-top:clamp(20px,2.4vw,32px)}
-.pm-add{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;min-height:62px;padding:10px 24px}
-.pm-add>svg{flex:none;width:21px;height:21px}
-.pm-add__txt{display:flex;flex-direction:column;align-items:flex-start;gap:1px}
-.pm-add .tib{font-size:.79rem;line-height:1.7;font-weight:500;opacity:.86}
-.pm-add .loc{font-family:var(--font-body);font-size:.77rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;line-height:1.5}
-html[lang="zh-CN"] .pm-add .loc,html[lang="ja"] .pm-add .loc{font-family:var(--font-cjk);font-weight:500}
+.pm-add{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:13px;width:100%;min-height:68px;padding:11px 22px}
+.pm-add>svg{flex:none;width:22px;height:22px}
+.pm-add__txt{display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:0}
+.pm-add .tib{font-size:.72rem;line-height:1.55;font-weight:500;opacity:.9;letter-spacing:.01em;white-space:normal;text-wrap:balance}
+.pm-add .loc{font-family:var(--font-body);font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.45;white-space:normal;text-wrap:balance}
+html[lang="zh-CN"] .pm-add .loc,html[lang="ja"] .pm-add .loc{font-family:var(--font-cjk);font-weight:500;letter-spacing:.14em;font-size:.82rem}
 .pm-note{display:flex;align-items:flex-start;justify-content:center;gap:8px;margin-top:13px}
 .pm-note>svg{flex:none;width:14px;height:14px;margin-top:4px;color:var(--gold)}
 .pm-note>.tib{font-size:.7rem;line-height:1.85;color:rgba(186,156,109,.78);margin-bottom:.08em;font-weight:400}
@@ -970,13 +970,13 @@ html[lang="zh-CN"] .media-placeholder__status .loc,html[lang="ja"] .media-placeh
 .pd-info .pm-materials{margin-top:clamp(18px,2.2vw,28px)}
 .pd-purchase{margin-top:clamp(24px,3vw,36px)}
 .pd-qty-row{display:flex;align-items:stretch;gap:12px}
-.qty-selector{display:flex;align-items:center;flex:none;height:62px;border:1px solid var(--line-strong);border-radius:2px;background:rgba(6,10,12,.55);overflow:hidden}
+.qty-selector{display:flex;align-items:center;flex:none;min-height:68px;height:auto;border:1px solid var(--line-strong);border-radius:2px;background:rgba(6,10,12,.55);overflow:hidden}
 .qty-selector button{display:grid;place-items:center;width:42px;height:100%;color:var(--ivory-2);transition:background .3s,color .3s}
 .qty-selector button:hover{background:rgba(213,177,111,.1);color:var(--gold-light)}
 .qty-selector button svg{width:16px;height:16px}
 .qty-selector input{width:48px;height:100%;padding:0;border:0;outline:none;background:transparent;text-align:center;color:var(--ivory-bright);font-family:var(--font-display);font-size:1.35rem;font-weight:500;-moz-appearance:textfield;appearance:textfield}
 .qty-selector input::-webkit-outer-spin-button,.qty-selector input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-.pd-add{flex:1;min-width:0;height:62px;min-height:62px}
+.pd-add{flex:1;min-width:0;height:auto;min-height:68px;padding:11px 22px}
 .pd-notes{display:flex;flex-direction:column;gap:10px;margin-top:18px}
 .pd-note{display:flex;align-items:flex-start;gap:9px}
 .pd-note>svg{flex:none;width:15px;height:15px;margin-top:4px;color:var(--gold)}
@@ -1170,7 +1170,7 @@ html[lang="zh-CN"] .brand-logo-note>.loc,html[lang="ja"] .brand-logo-note>.loc{f
   .pd-qty-row{gap:8px}
   .qty-selector button{width:36px}
   .qty-selector input{width:38px}
-  .pd-add{padding:10px 14px}
+  .pd-add{padding:11px 16px}
   .pd-frame-placeholder,.pd-3d-pending{padding:86px 22px 76px;gap:14px}
   .pd-frame-placeholder .pd-frame-title .loc,.pd-3d-pending .pd-3d-title .loc{font-size:1.75rem}
   .pd-related__head{flex-direction:column;align-items:flex-start;gap:12px}
@@ -1229,4 +1229,11 @@ html[data-dir="rtl"] .product-media,html[data-dir="rtl"] .chapter__media{directi
   .lang__menu button{padding:8px 28px 8px 9px}
   .lang__menu button .loc{font-size:.76rem}
   .lang__menu button .tib{font-size:.62rem}
+}
+@media (max-width:380px){
+  .pm-add{gap:10px;padding:11px 14px}
+  .pm-add>svg{width:20px;height:20px}
+  .pm-add .tib{font-size:.69rem}
+  .pm-add .loc{font-size:.73rem;letter-spacing:.09em}
+  html[lang="zh-CN"] .pm-add .loc,html[lang="ja"] .pm-add .loc{font-size:.78rem;letter-spacing:.11em}
 }
